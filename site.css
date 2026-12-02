@@ -105,6 +105,9 @@ h2 { letter-spacing: -.01em; }
 .foot-grid { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 32px; }
 .foot-logo { margin-left: -8px; display: block; }
 
+/* Zamka za botove u kontakt formi */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 /* Mjesta za stvarne podatke */
 .todo { outline: 1px dashed var(--bl-warning); outline-offset: 2px; background: var(--bl-warning-bg); color: var(--bl-warning); }
 

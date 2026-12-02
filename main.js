@@ -47,7 +47,7 @@
     links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
   }
 
-  /* Kontakt: provjera i priprema e-poruke (bez backenda) */
+  /* Kontakt: provjera i slanje preko /api/contact; ako slanje ne uspije, priprema se e-poruka */
   var form = document.getElementById('contact-form');
   var status = document.getElementById('form-status');
   function check(id, valid) {
@@ -62,10 +62,24 @@
     var bad = ['ime', 'email', 'poruka'][ok.indexOf(false)];
     if (bad) { document.getElementById(bad).focus(); status.textContent = ''; status.className = 'span-2'; return; }
     var podrucje = (form.querySelector('input[name=podrucje]:checked') || {}).value || '';
-    window.location.href = 'mailto:' + form.dataset.mailto +
-      '?subject=' + encodeURIComponent('Upit: ' + podrucje) +
-      '&body=' + encodeURIComponent(poruka + '\n\n' + ime + '\n' + email);
-    status.className = 'span-2 bl-alert bl-success';
-    status.textContent = 'Poruka je pripremljena u vašem programu za e-poštu. Pošaljite je odande.';
+    var button = form.querySelector('button[type=submit]');
+    function show(kind, text) { status.className = 'span-2 bl-alert bl-' + kind; status.textContent = text; }
+    function viaMail() {
+      window.location.href = 'mailto:' + form.dataset.mailto +
+        '?subject=' + encodeURIComponent('Upit: ' + podrucje) +
+        '&body=' + encodeURIComponent(poruka + '\n\n' + ime + '\n' + email);
+      show('warning', 'Slanje s ove stranice trenutačno nije uspjelo. Poruka je pripremljena u vašem programu za e-poštu, pošaljite je odande.');
+    }
+    button.disabled = true;
+    show('info', 'Šaljemo poruku...');
+    fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ime: ime, email: email, podrucje: podrucje, poruka: poruka, web: form.web.value })
+    }).then(function (res) {
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      show('success', 'Hvala, poruka je poslana. Javit ćemo se u roku od dva radna dana.');
+    }).catch(viaMail).then(function () { button.disabled = false; });
   });
 })();
