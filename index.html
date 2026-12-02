@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="hr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borealis | Web razvoj, poslovni sustavi i AI integracije</title>
+<meta name="description" content="Borealis razvija web aplikacije i poslovne sustave po mjeri te u njih uvodi AI povezan s vašim podacima. Programiranje, arhitektura i savjetovanje.">
+<link rel="canonical" href="https://borealis.hr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://borealis.hr/">
+<meta property="og:title" content="Borealis | Tehnologija s jasnim smjerom.">
+<meta property="og:description" content="Web razvoj, poslovni sustavi i AI integracije po mjeri vaših procesa.">
+<meta property="og:image" content="https://borealis.hr/assets/app-icon-512.png">
+<meta name="theme-color" content="#F4F8FA">
+<meta name="color-scheme" content="light dark">
+<script>
+  /* Tema prije prvog iscrtavanja: zadana je svijetla, tamna samo ako ju je posjetitelj odabrao. */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('bl-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  })();
+</script>
+<link rel="icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="bl-skip" href="#sadrzaj">Preskočite na sadržaj</a>
+
+<header class="top">
+  <div class="bl-container top-inner">
+    <a href="#" class="brand" aria-label="Borealis, početna">
+      <img class="on-light" src="assets/borealis-logo-v3-color.svg" alt="Borealis" width="172" height="64">
+      <img class="on-dark" src="assets/borealis-logo-v3-snow.svg" alt="Borealis" width="172" height="64">
+    </a>
+    <button class="bl-button bl-button-secondary bl-icon-button theme-button" id="theme" type="button" aria-pressed="false">
+      <span class="bl-sr">Tamna tema</span>
+      <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="bl-button bl-button-secondary menu-button" id="menu" type="button" aria-expanded="false" aria-controls="nav">Izbornik</button>
+    <nav class="nav" id="nav" aria-label="Glavna navigacija">
+      <a href="#usluge">Usluge</a>
+      <a href="#ai">AI</a>
+      <a href="#proces">Proces</a>
+      <a href="#o-nama">O nama</a>
+      <a class="bl-button" href="#kontakt">Razgovarajmo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="sadrzaj">
+
+  <section class="hero" aria-labelledby="hero-naslov">
+    <div class="bl-container hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Borealis / programiranje i IT rješenja</p>
+        <h1 class="bl-display" id="hero-naslov">Poslovni softver koji prati način na koji radite.</h1>
+        <p class="lede">Razvijamo web aplikacije i poslovne sustave po mjeri. AI povezujemo s vašim podacima tamo gdje štedi vrijeme, uz jasna pravila o tome što smije vidjeti.</p>
+        <div class="bl-row">
+          <a class="bl-button" href="#kontakt">Razgovarajmo
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="#usluge" class="text-link">Pogledajte usluge</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure" aria-hidden="true">
+        <svg viewBox="-8 -8 80 80" class="construct">
+          <defs>
+            <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+              <path class="c-grid" d="M4 0H0V4" fill="none" stroke-width=".15"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="64" height="64" fill="url(#g)"/>
+          <rect class="c-grid" x="0" y="0" width="64" height="64" fill="none" stroke-width=".25"/>
+          <path class="c-fjord" d="M5 8 C21 21 -3 35 5 48 L15 48 C7 35 31 21 15 8 Z"/>
+          <path class="c-aurora" d="M25 8 C41 21 17 35 25 48 L35 48 C27 35 51 21 35 8 Z"/>
+          <path class="c-aurora" d="M45 8 C61 21 37 35 45 48 L55 48 C47 35 71 21 55 8 Z"/>
+          <path class="c-fjord" d="M0 56H64V60H0Z"/>
+          <g class="c-guide" stroke-width=".2" stroke-dasharray=".8 .8" fill="none">
+            <path d="M-4 8H68M-4 48H68"/>
+          </g>
+          <g class="c-label" font-family="Courier New, monospace" font-size="2.2">
+            <text x="-7" y="9">8</text>
+            <text x="-7.6" y="49">48</text>
+            <text x="-7.6" y="59">56</text>
+          </g>
+        </svg>
+        <figcaption>Mreža 64 × 64 / tri trake, jedan horizont</figcaption>
+      </figure>
+    </div>
+
+    <div class="bl-container">
+      <ul class="hero-facts">
+        <li><span>01</span>Web aplikacije</li>
+        <li><span>02</span>Poslovni sustavi</li>
+        <li><span>03</span>AI integracije</li>
+        <li><span>04</span>Arhitektura i savjetovanje</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="usluge" aria-labelledby="usluge-naslov">
+    <div class="bl-container">
+      <div class="block-head">
+        <h2 id="usluge-naslov">Što radimo</h2>
+        <p class="bl-muted">Cijeli put od ideje do sustava u radu, ili samo dio koji vam nedostaje.</p>
+      </div>
+
+      <div class="rows">
+        <article class="row">
+          <span class="row-num">01</span>
+          <h3>Web razvoj</h3>
+          <p>Web aplikacije, korisnički portali i internetske stranice. Brze, pristupačne i jednostavne za održavanje.</p>
+          <ul class="tags"><li>Web aplikacije</li><li>Portali</li><li>API-ji</li><li>Modernizacija</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">02</span>
+          <h3>Poslovni sustavi</h3>
+          <p>Interni alati za evidencije, narudžbe, odobrenja i izvještaje. Povezujemo ih s ERP-om, CRM-om i drugim sustavima koje već koristite.</p>
+          <ul class="tags"><li>Interni alati</li><li>Integracije</li><li>Automatizacija</li><li>Izvještaji</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">03</span>
+          <h3>AI integracije</h3>
+          <p>Jezične modele povezujemo s vašom dokumentacijom i aplikacijama. Asistenti, obrada dokumenata i pretraživanje znanja unutar alata koje tim već koristi.</p>
+          <ul class="tags"><li>Pretraživanje znanja</li><li>Obrada dokumenata</li><li>Asistenti</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">04</span>
+          <h3>Arhitektura i savjetovanje</h3>
+          <p>Prije nego što krenete u razvoj: procjena postojećih sustava, izbor tehnologija i plan uvođenja s procjenom troška.</p>
+          <ul class="tags"><li>Tehnička procjena</li><li>Arhitektura</li><li>Plan uvođenja</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-white" id="ai" aria-labelledby="ai-naslov">
+    <div class="bl-container ai-grid">
+      <div>
+        <h2 id="ai-naslov">AI koji odgovara iz vaših dokumenata.</h2>
+        <p class="bl-reading">AI je koristan kad radi s vašim podacima, a ne samo s općim znanjem. Taj spoj gradimo kao svaki drugi dio sustava: s ovlastima, zapisom radnji i mjerljivim rezultatom.</p>
+        <ul class="principles">
+          <li><strong>Podaci ostaju pod vašom kontrolom.</strong> Model i smještaj biramo prema osjetljivosti podataka: oblak, privatni oblak ili vaša infrastruktura.</li>
+          <li><strong>Ovlasti po ulogama.</strong> Asistent vidi samo ono što smije vidjeti korisnik koji pita.</li>
+          <li><strong>Odgovor s izvorom.</strong> Svaka tvrdnja vodi na dokument iz kojeg je preuzeta.</li>
+          <li><strong>Počinjemo od jednog procesa.</strong> Mjerimo učinak i tek onda širimo.</li>
+        </ul>
+      </div>
+
+      <figure class="demo">
+        <div class="demo-bar">
+          <span class="demo-title">Interni asistent</span>
+          <span class="demo-note">Ilustrativni primjer sučelja</span>
+        </div>
+        <div class="demo-body">
+          <p class="msg msg-user">Koji je rok isporuke u ugovoru 2026-014 i tko ga je odobrio?</p>
+          <div class="msg msg-ai">
+            <p>Rok isporuke je 30 dana od zaprimanja narudžbenice. Ugovor je odobrila voditeljica nabave 12. ožujka 2026.</p>
+            <ul class="sources" aria-label="Izvori">
+              <li><code>Ugovor_2026-014.pdf</code> čl. 5, str. 3</li>
+              <li><code>Odobrenja / nabava</code> zapis #882</li>
+            </ul>
+          </div>
+          <p class="demo-meta">Pristup: nabava, čitanje / izvori: 2 dokumenta</p>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="proces" aria-labelledby="proces-naslov">
+    <div class="bl-container">
+      <div class="block-head">
+        <h2 id="proces-naslov">Kako radimo</h2>
+        <p class="bl-muted">Nakon svakog koraka znate što je gotovo, što slijedi i koliko košta.</p>
+      </div>
+      <ol class="timeline">
+        <li><h3>Razgovor</h3><p>Upoznajemo vaš proces, korisnike i postojeće sustave. Definiramo cilj i kako ćemo mjeriti uspjeh.</p></li>
+        <li><h3>Prijedlog</h3><p>Pisani prijedlog s arhitekturom, opsegom, rokovima i procjenom troška.</p></li>
+        <li><h3>Razvoj</h3><p>Kratki ciklusi i rano dostupna radna verzija koju možete isprobati.</p></li>
+        <li><h3>Uvođenje</h3><p>Puštanje u rad, edukacija korisnika te održavanje i nadogradnje.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block block-white" id="o-nama" aria-labelledby="o-nama-naslov">
+    <div class="bl-container about">
+      <div class="about-mark">
+        <img class="on-light" src="assets/borealis-mark-v3-color.svg" alt="" width="160" height="145">
+        <img class="on-dark" src="assets/borealis-mark-v3-aurora.svg" alt="" width="160" height="145">
+      </div>
+      <div>
+        <h2 id="o-nama-naslov">Sjever je smjer po kojem se ravnamo.</h2>
+        <p class="bl-reading">Borealis dolazi od latinskog <i lang="la">borealis</i>, „sjeverni”. Obrt je osnovao Igor Sjeverac, programer koji razvija web aplikacije i poslovne sustave za tvrtke kojima treba softver po mjeri.</p>
+        <!-- Biografija: ne navoditi klijente bez njihova dopuštenja. -->
+        <p class="bl-reading">Softver razvija više od dvadeset godina, a veći dio tog vremena vodi i razvojne timove: od voditelja hostinga i voditelja tima do direktora razvoja softvera s timovima do trideset inženjera za frontend, backend i mobilne aplikacije. Proizvode koje su ti timovi razvili danas koriste neke od najvećih tvrtki u regiji.</p>
+        <p class="bl-reading">Posljednjih godina najviše radi na sustavima u kojima je AI dio svakodnevnog posla: semantičkom pretraživanju e-pošte i dokumenata s odgovorima koji navode izvor, orkestraciji poslovnih procesa s AI agentima, prepoznavanju sadržaja u velikim arhivama fotografija te zajedničkoj prijavi i upravljanju identitetima.</p>
+        <p class="bl-reading">Tehnologije: .NET i Python na poslužitelju, React, Next.js i TypeScript u pregledniku, PostgreSQL i SQL Server za podatke, Docker i Kubernetes za isporuku te API-ji jezičnih modela i MCP. Microsoft Certified Professional.</p>
+        <p class="signature"><strong>Igor Sjeverac</strong><span>Osnivač / programer i arhitekt sustava</span>
+          <a href="https://www.linkedin.com/in/igor-sjeverac-29008837/" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="kontakt" aria-labelledby="kontakt-naslov">
+    <div class="bl-container">
+      <div class="contact-panel">
+        <div class="contact-intro">
+          <h2 id="kontakt-naslov">Recite nam što trebate riješiti.</h2>
+          <p>Nekoliko rečenica je dovoljno. Javit ćemo se u roku od dva radna dana s prijedlogom za kratki razgovor.</p>
+          <p class="contact-direct">Ili pišite izravno na<br><a href="mailto:info@borealis.hr">info@borealis.hr</a></p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate data-mailto="info@borealis.hr">
+          <div class="bl-field">
+            <label for="ime">Ime i prezime (obavezno)</label>
+            <input class="bl-input" id="ime" name="ime" autocomplete="name" required aria-describedby="ime-error">
+            <span class="bl-error" id="ime-error" hidden>Unesite ime i prezime.</span>
+          </div>
+          <div class="bl-field">
+            <label for="email">Poslovna e-adresa (obavezno)</label>
+            <input class="bl-input" type="email" id="email" name="email" autocomplete="email" required placeholder="ime@tvrtka.hr" aria-describedby="email-error">
+            <span class="bl-error" id="email-error" hidden>Unesite valjanu e-adresu, primjerice ime@tvrtka.hr.</span>
+          </div>
+          <fieldset class="span-2">
+            <legend>Područje</legend>
+            <div class="choices">
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Web razvoj" checked> Web razvoj</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Poslovni sustav"> Poslovni sustav</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="AI integracija"> AI integracija</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Savjetovanje"> Savjetovanje</label>
+            </div>
+          </fieldset>
+          <div class="bl-field span-2">
+            <label for="poruka">Poruka (obavezno)</label>
+            <textarea class="bl-input" id="poruka" name="poruka" required aria-describedby="poruka-help poruka-error"></textarea>
+            <span class="bl-help" id="poruka-help">Što trenutačno radite ručno ili sporo? Koji sustavi već postoje?</span>
+            <span class="bl-error" id="poruka-error" hidden>Napišite kratak opis.</span>
+          </div>
+          <div class="span-2 form-actions">
+            <button class="bl-button" type="submit">Pošaljite upit</button>
+            <p class="bl-help">Otvara se vaš program za e-poštu s pripremljenom porukom. Na ovoj stranici ništa ne spremamo.</p>
+          </div>
+          <div class="span-2" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="bl-container">
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo on-light" src="assets/borealis-logo-v3-color.svg" alt="Borealis" width="150" height="56">
+        <img class="foot-logo on-dark" src="assets/borealis-logo-v3-snow.svg" alt="Borealis" width="150" height="56">
+        <p class="bl-small bl-muted">Tehnologija s jasnim smjerom.</p>
+      </div>
+      <!-- Zakonski podaci obrta (Zakon o elektroničkoj trgovini) -->
+      <p class="bl-small">Borealis, obrt za usluge, vl. Igor Sjeverac<br>Čret 71, 10000 Zagreb<br>MBO: 99392780</p>
+      <p class="bl-small"><a href="mailto:info@borealis.hr">info@borealis.hr</a><br><a href="https://www.linkedin.com/in/igor-sjeverac-29008837/" rel="noopener">LinkedIn</a><br><span class="bl-muted">© 2026 Borealis</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

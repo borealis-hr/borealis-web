@@ -1,0 +1,71 @@
+(function () {
+  /* Tema */
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('theme');
+  var themeMeta = document.querySelector('meta[name=theme-color]');
+  function syncTheme() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    themeMeta.setAttribute('content', dark ? '#0B1720' : '#F4F8FA');
+  }
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('bl-theme', next); } catch (e) {}
+    syncTheme();
+  });
+  syncTheme();
+
+  /* Mobilni izbornik */
+  var menuBtn = document.getElementById('menu');
+  var nav = document.getElementById('nav');
+  var mq = matchMedia('(max-width: 899px)');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    nav.setAttribute('data-closed', String(!open && mq.matches));
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a') && mq.matches) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); }
+  });
+  (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(function () { setMenu(false); });
+  setMenu(false);
+
+  /* Aktivna stavka navigacije */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]:not(.bl-button)'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
+  }
+
+  /* Kontakt: provjera i priprema e-poruke (bez backenda) */
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('form-status');
+  function check(id, valid) {
+    document.getElementById(id).setAttribute('aria-invalid', String(!valid));
+    document.getElementById(id + '-error').hidden = valid;
+    return valid;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ime = form.ime.value.trim(), email = form.email.value.trim(), poruka = form.poruka.value.trim();
+    var ok = [check('ime', ime.length > 1), check('email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)), check('poruka', poruka.length > 0)];
+    var bad = ['ime', 'email', 'poruka'][ok.indexOf(false)];
+    if (bad) { document.getElementById(bad).focus(); status.textContent = ''; status.className = 'span-2'; return; }
+    var podrucje = (form.querySelector('input[name=podrucje]:checked') || {}).value || '';
+    window.location.href = 'mailto:' + form.dataset.mailto +
+      '?subject=' + encodeURIComponent('Upit: ' + podrucje) +
+      '&body=' + encodeURIComponent(poruka + '\n\n' + ime + '\n' + email);
+    status.className = 'span-2 bl-alert bl-success';
+    status.textContent = 'Poruka je pripremljena u vašem programu za e-poštu. Pošaljite je odande.';
+  });
+})();
