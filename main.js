@@ -16,6 +16,25 @@
   });
   syncTheme();
 
+  /* Jezik: tekstovi skripte i pamćenje odabira (kolačić čita functions/index.js) */
+  var en = root.lang === 'en';
+  var T = en ? {
+    subject: 'Enquiry: ',
+    fallback: 'Sending from this page did not work just now. The message is ready in your email program, please send it from there.',
+    sending: 'Sending your message...',
+    sent: 'Thank you, your message has been sent. We will get back to you within two business days.'
+  } : {
+    subject: 'Upit: ',
+    fallback: 'Slanje s ove stranice trenutačno nije uspjelo. Poruka je pripremljena u vašem programu za e-poštu, pošaljite je odande.',
+    sending: 'Šaljemo poruku...',
+    sent: 'Hvala, poruka je poslana. Javit ćemo se u roku od dva radna dana.'
+  };
+  Array.prototype.forEach.call(document.querySelectorAll('.lang a'), function (a) {
+    a.addEventListener('click', function () {
+      document.cookie = 'bl-lang=' + a.getAttribute('data-lang') + ';path=/;max-age=31536000;SameSite=Lax';
+    });
+  });
+
   /* Mobilni izbornik */
   var menuBtn = document.getElementById('menu');
   var nav = document.getElementById('nav');
@@ -66,20 +85,20 @@
     function show(kind, text) { status.className = 'span-2 bl-alert bl-' + kind; status.textContent = text; }
     function viaMail() {
       window.location.href = 'mailto:' + form.dataset.mailto +
-        '?subject=' + encodeURIComponent('Upit: ' + podrucje) +
+        '?subject=' + encodeURIComponent(T.subject + podrucje) +
         '&body=' + encodeURIComponent(poruka + '\n\n' + ime + '\n' + email);
-      show('warning', 'Slanje s ove stranice trenutačno nije uspjelo. Poruka je pripremljena u vašem programu za e-poštu, pošaljite je odande.');
+      show('warning', T.fallback);
     }
     button.disabled = true;
-    show('info', 'Šaljemo poruku...');
+    show('info', T.sending);
     fetch('/api/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ime: ime, email: email, podrucje: podrucje, poruka: poruka, web: form.web.value })
+      body: JSON.stringify({ ime: ime, email: email, podrucje: podrucje, poruka: poruka, jezik: en ? 'en' : 'hr', web: form.web.value })
     }).then(function (res) {
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
-      show('success', 'Hvala, poruka je poslana. Javit ćemo se u roku od dva radna dana.');
+      show('success', T.sent);
     }).catch(viaMail).then(function () { button.disabled = false; });
   });
 })();

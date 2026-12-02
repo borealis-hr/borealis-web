@@ -59,7 +59,7 @@ export async function onRequestPost({ request, env }) {
       to: [TO],
       replyTo: { email: email, name: ime },
       subject: 'Upit s weba: ' + podrucje,
-      textContent: poruka + '\n\n' + ime + '\n' + email + '\nPodručje: ' + podrucje
+      textContent: poruka + '\n\n' + ime + '\n' + email + '\nPodručje: ' + podrucje + '\nJezik stranice: ' + (data.jezik === 'en' ? 'engleski' : 'hrvatski')
     })
   });
 

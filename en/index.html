@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borealis | Web development, business systems and AI integration</title>
+<meta name="description" content="Borealis builds custom web applications and business systems, and connects AI to your own data. Development, architecture and consulting.">
+<link rel="canonical" href="https://borealis.hr/en/">
+<link rel="alternate" hreflang="hr" href="https://borealis.hr/">
+<link rel="alternate" hreflang="en" href="https://borealis.hr/en/">
+<link rel="alternate" hreflang="x-default" href="https://borealis.hr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://borealis.hr/en/">
+<meta property="og:title" content="Borealis | Technology with a clear direction.">
+<meta property="og:description" content="Web development, business systems and AI integration built around your processes.">
+<meta property="og:image" content="https://borealis.hr/assets/app-icon-512.png">
+<meta name="theme-color" content="#F4F8FA">
+<meta name="color-scheme" content="light dark">
+<script>
+  /* Theme before first paint: light by default, dark only if the visitor chose it. */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('bl-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  })();
+</script>
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/components.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="bl-skip" href="#content">Skip to content</a>
+
+<header class="top">
+  <div class="bl-container top-inner">
+    <a href="#" class="brand" aria-label="Borealis, home">
+      <img class="on-light" src="/assets/borealis-logo-v3-color.svg" alt="Borealis" width="172" height="64">
+      <img class="on-dark" src="/assets/borealis-logo-v3-snow.svg" alt="Borealis" width="172" height="64">
+    </a>
+    <button class="bl-button bl-button-secondary bl-icon-button theme-button" id="theme" type="button" aria-pressed="false">
+      <span class="bl-sr">Dark theme</span>
+      <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="bl-button bl-button-secondary menu-button" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#ai">AI</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a class="bl-button" href="#contact">Let's talk</a>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="/" lang="hr" hreflang="hr" data-lang="hr" title="Hrvatski">HR</a>
+        <a href="/en/" lang="en" hreflang="en" data-lang="en" aria-current="true" title="English">EN</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="bl-container hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Borealis / software development and IT solutions</p>
+        <h1 class="bl-display" id="hero-title">Business software that follows the way you work.</h1>
+        <p class="lede">We build custom web applications and business systems. We connect AI to your data where it saves time, with clear rules about what it is allowed to see.</p>
+        <div class="bl-row">
+          <a class="bl-button" href="#contact">Let's talk
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="#services" class="text-link">See our services</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure" aria-hidden="true">
+        <svg viewBox="-8 -8 80 80" class="construct">
+          <defs>
+            <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+              <path class="c-grid" d="M4 0H0V4" fill="none" stroke-width=".15"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="64" height="64" fill="url(#g)"/>
+          <rect class="c-grid" x="0" y="0" width="64" height="64" fill="none" stroke-width=".25"/>
+          <path class="c-fjord" d="M5 8 C21 21 -3 35 5 48 L15 48 C7 35 31 21 15 8 Z"/>
+          <path class="c-aurora" d="M25 8 C41 21 17 35 25 48 L35 48 C27 35 51 21 35 8 Z"/>
+          <path class="c-aurora" d="M45 8 C61 21 37 35 45 48 L55 48 C47 35 71 21 55 8 Z"/>
+          <path class="c-fjord" d="M0 56H64V60H0Z"/>
+          <g class="c-guide" stroke-width=".2" stroke-dasharray=".8 .8" fill="none">
+            <path d="M-4 8H68M-4 48H68"/>
+          </g>
+          <g class="c-label" font-family="Courier New, monospace" font-size="2.2">
+            <text x="-7" y="9">8</text>
+            <text x="-7.6" y="49">48</text>
+            <text x="-7.6" y="59">56</text>
+          </g>
+        </svg>
+        <figcaption>64 × 64 grid / three bands, one horizon</figcaption>
+      </figure>
+    </div>
+
+    <div class="bl-container">
+      <ul class="hero-facts">
+        <li><span>01</span>Web applications</li>
+        <li><span>02</span>Business systems</li>
+        <li><span>03</span>AI integration</li>
+        <li><span>04</span>Architecture and consulting</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="services" aria-labelledby="services-title">
+    <div class="bl-container">
+      <div class="block-head">
+        <h2 id="services-title">What we do</h2>
+        <p class="bl-muted">The whole way from an idea to a system in production, or just the part you are missing.</p>
+      </div>
+
+      <div class="rows">
+        <article class="row">
+          <span class="row-num">01</span>
+          <h3>Web development</h3>
+          <p>Web applications, customer portals and websites. Fast, accessible and easy to maintain.</p>
+          <ul class="tags"><li>Web applications</li><li>Portals</li><li>APIs</li><li>Modernisation</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">02</span>
+          <h3>Business systems</h3>
+          <p>Internal tools for records, orders, approvals and reports. We connect them to the ERP, CRM and other systems you already use.</p>
+          <ul class="tags"><li>Internal tools</li><li>Integrations</li><li>Automation</li><li>Reporting</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">03</span>
+          <h3>AI integration</h3>
+          <p>We connect language models to your documentation and applications. Assistants, document processing and knowledge search inside the tools your team already uses.</p>
+          <ul class="tags"><li>Knowledge search</li><li>Document processing</li><li>Assistants</li></ul>
+        </article>
+        <article class="row">
+          <span class="row-num">04</span>
+          <h3>Architecture and consulting</h3>
+          <p>Before you start building: an assessment of your existing systems, technology choices and a rollout plan with a cost estimate.</p>
+          <ul class="tags"><li>Technical assessment</li><li>Architecture</li><li>Rollout plan</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-white" id="ai" aria-labelledby="ai-title">
+    <div class="bl-container ai-grid">
+      <div>
+        <h2 id="ai-title">AI that answers from your documents.</h2>
+        <p class="bl-reading">AI is useful when it works with your data, not just with general knowledge. We build that connection like any other part of a system: with permissions, an audit trail and a measurable result.</p>
+        <ul class="principles">
+          <li><strong>Your data stays under your control.</strong> We choose the model and hosting by how sensitive the data is: cloud, private cloud or your own infrastructure.</li>
+          <li><strong>Role-based permissions.</strong> The assistant sees only what the person asking is allowed to see.</li>
+          <li><strong>Answers with sources.</strong> Every statement links to the document it came from.</li>
+          <li><strong>We start with one process.</strong> We measure the effect and only then expand.</li>
+        </ul>
+      </div>
+
+      <figure class="demo">
+        <div class="demo-bar">
+          <span class="demo-title">Internal assistant</span>
+          <span class="demo-note">Illustrative interface example</span>
+        </div>
+        <div class="demo-body">
+          <p class="msg msg-user">What is the delivery deadline in contract 2026-014, and who approved it?</p>
+          <div class="msg msg-ai">
+            <p>Delivery is due 30 days after the purchase order is received. The contract was approved by the head of procurement on 12 March 2026.</p>
+            <ul class="sources" aria-label="Sources">
+              <li><code>Contract_2026-014.pdf</code> art. 5, p. 3</li>
+              <li><code>Approvals / procurement</code> record #882</li>
+            </ul>
+          </div>
+          <p class="demo-meta">Access: procurement, read-only / sources: 2 documents</p>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="process" aria-labelledby="process-title">
+    <div class="bl-container">
+      <div class="block-head">
+        <h2 id="process-title">How we work</h2>
+        <p class="bl-muted">After every step you know what is done, what comes next and what it costs.</p>
+      </div>
+      <ol class="timeline">
+        <li><h3>Conversation</h3><p>We get to know your process, your users and your existing systems. We define the goal and how we will measure success.</p></li>
+        <li><h3>Proposal</h3><p>A written proposal with the architecture, scope, timeline and cost estimate.</p></li>
+        <li><h3>Development</h3><p>Short cycles and an early working version you can try out.</p></li>
+        <li><h3>Rollout</h3><p>Go-live, user training, then maintenance and upgrades.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block block-white" id="about" aria-labelledby="about-title">
+    <div class="bl-container about">
+      <div class="about-mark">
+        <img class="on-light" src="/assets/borealis-mark-v3-color.svg" alt="" width="160" height="145">
+        <img class="on-dark" src="/assets/borealis-mark-v3-aurora.svg" alt="" width="160" height="145">
+      </div>
+      <div>
+        <h2 id="about-title">North is the direction we steer by.</h2>
+        <p class="bl-reading">Borealis comes from the Latin <i lang="la">borealis</i>, "northern". The business was founded by Igor Sjeverac, a developer who builds web applications and business systems for companies that need custom software.</p>
+        <!-- Biography: do not name clients without their permission. -->
+        <p class="bl-reading">He has been building software for more than twenty years and leading development teams for most of that time: from head of hosting and team lead to director of software development, with teams of up to thirty frontend, backend and mobile engineers. Products built by those teams are used today by some of the largest companies in the region.</p>
+        <p class="bl-reading">In recent years he has worked mostly on systems where AI is part of everyday work: semantic search over email and documents with answers that cite their sources, orchestration of business processes with AI agents, content recognition in large photo archives, and single sign-on and identity management.</p>
+        <p class="bl-reading">Technologies: .NET and Python on the server, React, Next.js and TypeScript in the browser, PostgreSQL and SQL Server for data, Docker and Kubernetes for delivery, plus language model APIs and MCP. Microsoft Certified Professional.</p>
+        <p class="signature"><strong>Igor Sjeverac</strong><span>Founder / developer and systems architect</span>
+          <a href="https://www.linkedin.com/in/igor-sjeverac-29008837/" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="contact-title">
+    <div class="bl-container">
+      <div class="contact-panel">
+        <div class="contact-intro">
+          <h2 id="contact-title">Tell us what you need solved.</h2>
+          <p>A few sentences are enough. We will get back to you within two business days to suggest a short call.</p>
+          <p class="contact-direct">Or write directly to<br><a href="mailto:info@borealis.hr">info@borealis.hr</a></p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate data-mailto="info@borealis.hr">
+          <div class="bl-field">
+            <label for="ime">Full name (required)</label>
+            <input class="bl-input" id="ime" name="ime" autocomplete="name" required aria-describedby="ime-error">
+            <span class="bl-error" id="ime-error" hidden>Enter your full name.</span>
+          </div>
+          <div class="bl-field">
+            <label for="email">Work email (required)</label>
+            <input class="bl-input" type="email" id="email" name="email" autocomplete="email" required placeholder="name@company.com" aria-describedby="email-error">
+            <span class="bl-error" id="email-error" hidden>Enter a valid email address, for example name@company.com.</span>
+          </div>
+          <fieldset class="span-2">
+            <legend>Area</legend>
+            <div class="choices">
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Web razvoj" checked> Web development</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Poslovni sustav"> Business system</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="AI integracija"> AI integration</label>
+              <label class="bl-choice"><input type="radio" name="podrucje" value="Savjetovanje"> Consulting</label>
+            </div>
+          </fieldset>
+          <div class="bl-field span-2">
+            <label for="poruka">Message (required)</label>
+            <textarea class="bl-input" id="poruka" name="poruka" required aria-describedby="poruka-help poruka-error"></textarea>
+            <span class="bl-help" id="poruka-help">What do you currently do by hand or too slowly? Which systems are already in place?</span>
+            <span class="bl-error" id="poruka-error" hidden>Write a short description.</span>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="web">Leave this field empty</label>
+            <input id="web" name="web" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="span-2 form-actions">
+            <button class="bl-button" type="submit">Send enquiry</button>
+            <p class="bl-help">Your message goes straight to our inbox. Nothing is stored on this site.</p>
+          </div>
+          <div class="span-2" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="bl-container">
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo on-light" src="/assets/borealis-logo-v3-color.svg" alt="Borealis" width="150" height="56">
+        <img class="foot-logo on-dark" src="/assets/borealis-logo-v3-snow.svg" alt="Borealis" width="150" height="56">
+        <p class="bl-small bl-muted">Technology with a clear direction.</p>
+      </div>
+      <!-- Legal details of the business; the registered name stays in Croatian. -->
+      <p class="bl-small">Borealis, obrt za usluge, vl. Igor Sjeverac<br>Čret 71, 10000 Zagreb, Croatia<br>Registration no. (MBO): 99392780</p>
+      <p class="bl-small"><a href="mailto:info@borealis.hr">info@borealis.hr</a><br><a href="https://www.linkedin.com/in/igor-sjeverac-29008837/" rel="noopener">LinkedIn</a><br><span class="bl-muted">© 2026 Borealis</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
