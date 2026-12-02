@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="hr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaštita privatnosti | Borealis</title>
+<meta name="description" content="Kako Borealis postupa s osobnim podacima iz kontaktnog obrasca i što stranica sprema u vašem pregledniku.">
+<link rel="canonical" href="https://borealis.hr/privatnost/">
+<link rel="alternate" hreflang="hr" href="https://borealis.hr/privatnost/">
+<link rel="alternate" hreflang="en" href="https://borealis.hr/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://borealis.hr/privatnost/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://borealis.hr/privatnost/">
+<meta property="og:title" content="Zaštita privatnosti | Borealis">
+<meta property="og:description" content="Kako Borealis postupa s osobnim podacima iz kontaktnog obrasca i što stranica sprema u vašem pregledniku.">
+<meta property="og:image" content="https://borealis.hr/assets/app-icon-512.png">
+<meta name="theme-color" content="#F4F8FA">
+<meta name="color-scheme" content="light dark">
+<script>
+  /* Tema prije prvog iscrtavanja: zadana je svijetla, tamna samo ako ju je posjetitelj odabrao. */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('bl-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  })();
+</script>
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/components.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="bl-skip" href="#sadrzaj">Preskočite na sadržaj</a>
+
+<header class="top">
+  <div class="bl-container top-inner">
+    <a href="/" class="brand" aria-label="Borealis, početna">
+      <img class="on-light" src="/assets/borealis-logo-v3-color.svg" alt="Borealis" width="172" height="64">
+      <img class="on-dark" src="/assets/borealis-logo-v3-snow.svg" alt="Borealis" width="172" height="64">
+    </a>
+    <button class="bl-button bl-button-secondary bl-icon-button theme-button" id="theme" type="button" aria-pressed="false">
+      <span class="bl-sr">Tamna tema</span>
+      <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="bl-button bl-button-secondary menu-button" id="menu" type="button" aria-expanded="false" aria-controls="nav">Izbornik</button>
+    <nav class="nav" id="nav" aria-label="Glavna navigacija">
+      <a href="/#usluge">Usluge</a>
+      <a href="/#ai">AI</a>
+      <a href="/#proces">Proces</a>
+      <a href="/#o-nama">O nama</a>
+      <a class="bl-button" href="/#kontakt">Razgovarajmo</a>
+      <div class="lang" role="group" aria-label="Jezik">
+        <a href="/privatnost/" lang="hr" hreflang="hr" data-lang="hr" aria-current="true" title="Hrvatski">HR</a>
+        <a href="/en/privacy/" lang="en" hreflang="en" data-lang="en" title="English">EN</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="sadrzaj">
+  <section class="block legal" aria-labelledby="naslov">
+    <div class="bl-container">
+      <h1 id="naslov">Zaštita privatnosti</h1>
+      <p class="bl-muted">Vrijedi od 2. prosinca 2026.</p>
+
+      <h2>Tko obrađuje podatke</h2>
+      <p>Voditelj obrade je Borealis, obrt za usluge, vl. Igor Sjeverac, Čret 71, 10000 Zagreb. Za sva pitanja o osobnim podacima pišite na <a href="mailto:info@borealis.hr">info@borealis.hr</a>.</p>
+
+      <h2>Koje podatke prikupljamo i zašto</h2>
+      <p>Kad pošaljete upit putem kontaktnog obrasca ili e-poštom, obrađujemo podatke koje sami upišete: ime i prezime, e-adresu, odabrano područje i tekst poruke. Koristimo ih samo da odgovorimo na upit i dogovorimo moguću suradnju.</p>
+      <p>Pravna osnova je poduzimanje radnji na vaš zahtjev prije sklapanja ugovora (čl. 6. st. 1. t. b Opće uredbe o zaštiti podataka) te naš legitimni interes da odgovorimo na poslovne upite (čl. 6. st. 1. t. f).</p>
+      <p>Podatke ne koristimo za marketing, ne prodajemo ih i ne izrađujemo profile posjetitelja.</p>
+
+      <h2>Tko još sudjeluje u obradi</h2>
+      <p>Poruka s obrasca ne sprema se na ovoj stranici, nego se prosljeđuje u naš sandučić e-pošte. Pritom koristimo ove pružatelje usluga:</p>
+      <ul>
+        <li><strong>Cloudflare</strong> - smještaj stranice i prosljeđivanje e-pošte. Radi isporuke stranice i zaštite od zlouporabe obrađuje IP adresu posjetitelja.</li>
+        <li><strong>Brevo</strong> - slanje poruke s kontaktnog obrasca.</li>
+        <li><strong>Google (Gmail)</strong> - sandučić e-pošte u kojem čuvamo prepisku.</li>
+      </ul>
+      <p>Neki od tih pružatelja mogu podatke obrađivati izvan Europskog gospodarskog prostora. U tom se slučaju prijenos temelji na zaštitnim mjerama koje predviđa Opća uredba, primjerice na standardnim ugovornim klauzulama ili okviru EU-SAD za privatnost podataka.</p>
+
+      <h2>Koliko dugo čuvamo podatke</h2>
+      <p>Upite i prepisku čuvamo najdulje dvije godine od zadnje poruke. Ako iz upita nastane suradnja, podatke čuvamo koliko zahtijevaju propisi o poslovnoj dokumentaciji.</p>
+
+      <h2>Kolačići i pohrana u pregledniku</h2>
+      <p>Stranica ne koristi kolačiće za analitiku, oglašavanje ni praćenje i ne učitava sadržaj trećih strana. Zato vas ne pitamo za privolu.</p>
+      <p>U vašem pregledniku sprema se samo ono što sami odaberete:</p>
+      <ul>
+        <li><strong>Jezik</strong> - kolačić <code>bl-lang</code>, traje godinu dana, pamti jeste li odabrali hrvatsku ili englesku verziju.</li>
+        <li><strong>Tema</strong> - zapis <code>bl-theme</code> u lokalnoj pohrani preglednika, pamti svijetlu ili tamnu temu.</li>
+      </ul>
+      <p>Pri prvom posjetu jezik predlažemo prema državi iz koje dolazite i jeziku preglednika. Taj se podatak koristi samo u tom trenutku i ne sprema se.</p>
+
+      <h2>Vaša prava</h2>
+      <p>Možete zatražiti uvid u svoje podatke, njihov ispravak ili brisanje, ograničenje obrade i prijenos podataka te uložiti prigovor na obradu. Dovoljno je pisati na <a href="mailto:info@borealis.hr">info@borealis.hr</a>.</p>
+      <p>Ako smatrate da obrada nije u skladu s propisima, možete podnijeti pritužbu Agenciji za zaštitu osobnih podataka (<a href="https://azop.hr" rel="noopener">azop.hr</a>).</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="bl-container">
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo on-light" src="/assets/borealis-logo-v3-color.svg" alt="Borealis" width="150" height="56">
+        <img class="foot-logo on-dark" src="/assets/borealis-logo-v3-snow.svg" alt="Borealis" width="150" height="56">
+        <p class="bl-small bl-muted">Tehnologija s jasnim smjerom.</p>
+      </div>
+      <!-- Zakonski podaci obrta (Zakon o elektroničkoj trgovini) -->
+      <p class="bl-small">Borealis, obrt za usluge, vl. Igor Sjeverac<br>Čret 71, 10000 Zagreb<br>MBO: 99392780</p>
+      <p class="bl-small"><a href="mailto:info@borealis.hr">info@borealis.hr</a><br><a href="https://www.linkedin.com/in/igor-sjeverac-29008837/" rel="noopener">LinkedIn</a><br><a href="/privatnost/">Zaštita privatnosti</a><br><span class="bl-muted">© 2026 Borealis</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>

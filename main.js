@@ -68,6 +68,7 @@
 
   /* Kontakt: provjera i slanje preko /api/contact; ako slanje ne uspije, priprema se e-poruka */
   var form = document.getElementById('contact-form');
+  if (!form) return;
   var status = document.getElementById('form-status');
   function check(id, valid) {
     document.getElementById(id).setAttribute('aria-invalid', String(!valid));
