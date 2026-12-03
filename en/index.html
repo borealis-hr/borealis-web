@@ -222,7 +222,7 @@
           <p>A few sentences are enough. We will get back to you within two business days to suggest a short call.</p>
           <p class="contact-direct">Or write directly to<br><a href="mailto:info@borealis.hr">info@borealis.hr</a></p>
         </div>
-        <form class="contact-form" id="contact-form" novalidate data-mailto="info@borealis.hr">
+        <form class="contact-form" id="contact-form" novalidate data-mailto="info@borealis.hr" data-turnstile="">
           <div class="bl-field">
             <label for="ime">Full name (required)</label>
             <input class="bl-input" id="ime" name="ime" autocomplete="name" required aria-describedby="ime-error">
@@ -252,6 +252,7 @@
             <label for="web">Leave this field empty</label>
             <input id="web" name="web" tabindex="-1" autocomplete="off">
           </div>
+          <div class="span-2" id="turnstile"></div>
           <div class="span-2 form-actions">
             <button class="bl-button" type="submit">Send enquiry</button>
             <p class="bl-help">Your message goes straight to our inbox. Nothing is stored on this site. See our <a href="/en/privacy/">privacy notice</a>.</p>

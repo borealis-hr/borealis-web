@@ -1,5 +1,6 @@
 /* Kontakt forma: prima upit i šalje ga preko Brevo API-ja na info@borealis.hr.
-   Ključ je u Cloudflare Pages varijabli BREVO_API_KEY (Settings > Variables and Secrets), nikad u kodu. */
+   Ključ je u Cloudflare Pages varijabli BREVO_API_KEY (Settings > Variables and Secrets), nikad u kodu.
+   Ako postoji varijabla TURNSTILE_SECRET_KEY, prije slanja se provjerava Cloudflare Turnstile token. */
 
 const TO = { email: 'info@borealis.hr', name: 'Borealis' };
 const FROM = { email: 'info@borealis.hr', name: 'Borealis web' };
@@ -28,6 +29,19 @@ function allowedOrigin(request) {
   }
 }
 
+async function turnstileOk(token, request, env) {
+  if (!token) return false;
+  const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET_KEY, response: token });
+  const ip = request.headers.get('cf-connecting-ip');
+  if (ip) body.set('remoteip', ip);
+  try {
+    const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: body });
+    return (await res.json()).success === true;
+  } catch (e) {
+    return false;
+  }
+}
+
 export async function onRequestPost({ request, env }) {
   if (!allowedOrigin(request)) return json({ ok: false, error: 'origin' }, 403);
   if (!env.BREVO_API_KEY) return json({ ok: false, error: 'config' }, 503);
@@ -49,6 +63,10 @@ export async function onRequestPost({ request, env }) {
 
   if (ime.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !poruka) {
     return json({ ok: false, error: 'validation' }, 400);
+  }
+
+  if (env.TURNSTILE_SECRET_KEY && !(await turnstileOk(clean(data.token, 4096), request, env))) {
+    return json({ ok: false, error: 'captcha' }, 403);
   }
 
   const res = await fetch('https://api.brevo.com/v3/smtp/email', {

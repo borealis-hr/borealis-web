@@ -56,11 +56,13 @@ Forma šalje podatke na `/api/contact`. Funkcija provjerava porijeklo zahtjeva i
 
 Brevo API ključ nije u repozitoriju. Sprema se kao tajna varijabla `BREVO_API_KEY` u Cloudflare Pagesu (Settings > Variables and Secrets). Promjena varijable vrijedi tek od sljedeće objave.
 
+Formu od botova štiti Cloudflare Turnstile. Javni ključ (site key) je u atributu `data-turnstile` na formi u obje jezične verzije; tajni ključ je varijabla `TURNSTILE_SECRET_KEY` u Cloudflare Pagesu. Bez javnog ključa provjera se ne prikazuje, a bez tajnog je funkcija ne zahtijeva.
+
 Vrijednosti polja "Područje" su na hrvatskom u obje jezične verzije jer ih funkcija provjerava prema popisu `PODRUCJA`.
 
 **Privatnost**
 
-Stranica ne postavlja kolačiće za analitiku ni praćenje. U pregledniku se sprema samo odabir jezika (kolačić `bl-lang`) i teme (`bl-theme` u lokalnoj pohrani). Posjećenost se mjeri uslugom Cloudflare Web Analytics, koja ne koristi kolačiće; skriptu ubacuje Cloudflare, nije u ovom repozitoriju.
+Stranica ne postavlja kolačiće za analitiku ni praćenje. U pregledniku se sprema samo odabir jezika (kolačić `bl-lang`) i teme (`bl-theme` u lokalnoj pohrani). Kontakt forma učitava Cloudflare Turnstile. Posjećenost se mjeri uslugom Cloudflare Web Analytics, koja ne koristi kolačiće; skriptu ubacuje Cloudflare, nije u ovom repozitoriju.
 
 Ako se doda bilo što što sprema podatke ili učitava sadržaj trećih strana, treba ažurirati obje stranice o zaštiti privatnosti.
 
